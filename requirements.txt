@@ -1,1 +1,7 @@
-streamlit>=1.40.0\npandas\nnumpy\nscipy\nscikit-learn\nrequests\nxgboost\n
+streamlit>=1.40.0
+pandas
+numpy
+scipy
+scikit-learn
+requests
+xgboost
